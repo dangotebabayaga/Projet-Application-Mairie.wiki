@@ -18,7 +18,7 @@ La cible que nous visons sont les communes.
 |-----------|-----------|-----------|
 | BETEOU Cherif | dangotebabayaga  | Expert fonctionnel  |
 | GUILAVOGUI David | X | Responsable marketing et ergonome  |
-| PECHON Morgane |  ForLunt | Expert technique |
+| PECHON Morgane |  ForLunt | Expert technique - Pilote de projet |
 | Nicolas MERCEREAU | X | Client |
 
 ***
