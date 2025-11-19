@@ -56,7 +56,7 @@ Donc chaque personne dispose d’environ 100 jours de travail effectif.
 
 ***
 ### Planning
-Visble sur le [Gantt](https://gantt-online.com/share/d47b65b1d57b65d857)
+Visible sur le [Gantt](https://gantt-online.com/share/d47b65b1d57b65d857)
 
 ***
 
@@ -65,5 +65,8 @@ Visble sur le [Gantt](https://gantt-online.com/share/d47b65b1d57b65d857)
 en cas de glissement de planning
   * le chef de projet avisera des actions à mettre en œuvre dans de tels cas
 * s’assure de la communication interne et externe vers le client ou le fournisseur
-(validations)
+*  Chaque tâche à ça branche et devra passer par le merge pour être validé
+*  Les tâches sont valides si les tests associés sont passés
+*  Les tests utilisateur seront réalisés par un relecteur assigné lors d’un merge
+
 
